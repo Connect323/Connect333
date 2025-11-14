@@ -1,0 +1,89 @@
+/* Fontes */
+
+/* Coolvetica */
+
+@font-face {
+    font-family: "Coolvetica-bold";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/CoolveticaRg.otf);
+}
+
+@font-face {
+    font-family: "Coolvetica-bold-italic";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/CoolveticaRgIt.otf);
+}
+
+@font-face {
+    font-family: "Coolvetica-cond";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/CoolveticaRgCond.otf);
+}
+
+/* Calibri */
+
+@font-face {
+    font-family: "Calibri-regular";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/calibri-regular.ttf);
+}
+
+@font-face {
+    font-family: "Calibri-italic";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/calibri-italic.ttf);
+}
+
+@font-face {
+    font-family: "Calibri-bold";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/calibri-bold.ttf);
+}
+
+@font-face {
+    font-family: "Calibri-bold-italic";
+    src: url(/Users/46259062885/Downloads/Connect/Tipografia/calibri-bold-italic.ttf);
+}
+
+/* Começo do codigo */
+
+/* Menu */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+.container-grid {
+    width: 100vw;
+    max-width: 1400px;
+}
+
+.menu {
+    height: 100vh;
+    
+}
+
+.menu img {
+    height: 80px;
+    
+    margin-top: 20px;
+    margin-left: 35px;
+}
+
+header .container-grid {
+    height: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+}
+
+.secao {
+    width: 800px;
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 50px;
+}
